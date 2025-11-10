@@ -1,0 +1,5 @@
+•	Petition Cards: show title, category, location, status, sign count.
+•	Filter by category, location, status.
+•	Create Petition modal (title, description, category, location).
+•	Sign Button (adds signature).
+•	Edit/View Button (if created by user).

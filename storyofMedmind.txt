@@ -1,0 +1,1 @@
+Medmind is a alarm based app with AI chat boat
